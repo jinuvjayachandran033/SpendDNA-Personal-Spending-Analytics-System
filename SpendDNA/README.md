@@ -22,9 +22,12 @@ For the official project run, keep the notebook and the supplied CSV together:
 
 ```text
 SpendDNA/
-├── SpendDNA_Jinu_Reviewed_ReportExport.ipynb
-├── rahul_transactions.csv
-└── README.md
+├──Screenshots
+datasets/
+└── rahul_transactions.csv
+├── SpendDNA_Jinu.ipynb
+├── README.md
+└── SpendDNA_Report.txt
 ```
 
 The notebook also checks a `datasets/` folder if the CSV is not found beside the notebook. The default input is `rahul_transactions.csv`, as required for the graded project. The optional CSV-format adapter is an extension; it is not a replacement for the official dataset.
