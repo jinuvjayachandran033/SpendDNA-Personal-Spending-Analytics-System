@@ -75,7 +75,7 @@ jupyter notebook
 ```
 
 
-Open `SpendDNA_Jinu_Reviewed_ReportExport.ipynb` and run the cells from top to bottom.
+Open `SpendDNA_Jinu.ipynb` and run the cells from top to bottom.
 
 
 ## Selecting a CSV file
