@@ -130,4 +130,3 @@ AI assistance was used for selected debugging, code review and CSV-compatibility
 - **Department:** Artificial Intelligence and Data Science
 - **Developed by:** Jinu J Chandran
 
-Update the batch and submission details in the notebook before submitting the project.
