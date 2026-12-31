@@ -36,9 +36,12 @@ For the official project run, keep the notebook and the supplied CSV together:
 
 ```text
 SpendDNA/
-├── SpendDNA_Jinu_Reviewed_ReportExport.ipynb
-├── rahul_transactions.csv
-└── README.md
+├──Screenshots
+datasets/
+└── rahul_transactions.csv
+├── SpendDNA_Jinu.ipynb
+├── README.md
+└── SpendDNA_Report.txt
 ```
 
 
@@ -194,8 +197,5 @@ mappings, outputs and interpretations should be checked by the project author.
 - **Project type:** Minor Project / Internship Project
 - **Department:** Artificial Intelligence and Data Science
 - **Developed by:** Jinu J Chandran
-
-
-
 
 
