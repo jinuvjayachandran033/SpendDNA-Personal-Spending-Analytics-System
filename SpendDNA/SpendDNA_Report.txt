@@ -1,0 +1,68 @@
+============================================================================
+                 SpendDNA REPORT - RAHUL SHARMA
+ 1,310 transactions | Jan 2024 to Jun 2024
+============================================================================
+
+EXECUTIVE SUMMARY
+----------------------------------------------------------------------------
+Total credits             : Rs. 509,774
+Total debits              : Rs. 1,678,901
+Net cash flow             : Rs. -1,169,127
+Savings rate              : -229.34%
+Transactions              : 1,310
+Identified debit merchants: 39
+Unidentified transactions : 0
+
+TOP CATEGORIES (% OF TOTAL DEBITS)
+----------------------------------------------------------------------------
+E-commerce             ########                  35.37%     Rs. 593,769
+Investments            ####                      14.78%     Rs. 248,160
+Personal Transfer      ##                         7.90%     Rs. 132,599
+Food Delivery          ##                         7.69%     Rs. 129,054
+Restaurants            ##                         7.01%     Rs. 117,737
+Quick Commerce         #                          5.70%      Rs. 95,667
+Fuel                   #                          5.32%      Rs. 89,303
+Groceries              #                          3.54%      Rs. 59,407
+
+TOP VENDORS BY DEBIT AMOUNT
+----------------------------------------------------------------------------
+Amazon                      Rs. 318,422  (76 transactions)
+Zerodha                     Rs. 210,000  (14 transactions)
+Flipkart                    Rs. 177,510  (47 transactions)
+Swiggy                       Rs. 73,738  (176 transactions)
+Myntra                       Rs. 69,529  (20 transactions)
+
+MONTHLY TREND - FOOD DELIVERY
+----------------------------------------------------------------------------
+2024-01          Rs. 20,890  ################
+2024-02          Rs. 21,452  #################
+2024-03          Rs. 20,850  ################
+2024-04          Rs. 23,054  ##################
+2024-05          Rs. 22,167  #################
+2024-06          Rs. 20,641  ################
+
+TIME-OF-DAY PATTERNS
+----------------------------------------------------------------------------
+Food Delivery between 21:00 and 02:00 : 20.54% (61/297)
+Cafe transactions between 08:00-11:59 : 35.35% (35/99)
+
+TOP ANOMALIES (CATEGORY Z-SCORE > 2)
+----------------------------------------------------------------------------
+26 Jun   Amazon                   Rs. 22,008  (z=3.97)
+07 Feb   Amazon                   Rs. 21,986  (z=3.97)
+26 Feb   Restaurant UPI            Rs. 8,383  (z=3.88)
+22 Jun   Dineout                   Rs. 7,935  (z=3.63)
+31 Mar   Meghana Foods             Rs. 7,931  (z=3.63)
+
+SPENDING ARCHETYPES
+----------------------------------------------------------------------------
+-> THE SHOPAHOLIC                   E-commerce: 35.37% of debits
+-> THE SUBSCRIPTION LOVER           7 distinct subscription vendors: Airtel, Amazon Prime, Disney+ Hotstar, Jio, Netflix, Spotify, Vi
+-> THE YOLO SPENDER                 Savings rate: -229.34%
+
+KEY INSIGHTS
+----------------------------------------------------------------------------
+1. E-commerce is the largest debit category, accounting for 35.37% of debit outflow.
+2. 20.54% of Food Delivery transactions occurred between 21:00 and 02:00.
+3. 26 debit transactions crossed the category-level Z-score threshold; the highest score was 3.97 for Amazon.
+============================================================================
