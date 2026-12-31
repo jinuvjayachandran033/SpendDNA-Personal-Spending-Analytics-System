@@ -58,7 +58,7 @@ Open `SpendDNA_Jinu_Reviewed_ReportExport.ipynb` and run the cells from top to b
 The input filename is set near the beginning of the notebook:
 
 ```python
-DATA_FILE = "rahul_transactions.csv"
+DATA_FILE = "datasets/rahul_transactions.csv"
 ```
 
 For the official assessment, leave this as `rahul_transactions.csv`. For an optional test with another statement, change the value to the other CSV filename and place that file beside the notebook or inside the `datasets/` folder.
